@@ -11,7 +11,7 @@
 | issues filed | 50 |
 | repositories touched | 6 |
 
-<sub>window: 2025-12-21 to 2026-12-21</sub>
+<sub>window: 2025-12-22 to 2026-12-22</sub>
 
 ## monthly activity
 
@@ -82,7 +82,7 @@
 | 2026-02-23 | merged | +12/-4 | [Add keyboard shortcut to focus algolia search input box.](https://github.com/precice/precice.github.io/pull/790) |
 | 2026-02-22 | merged | +10/-5 | [Add jekyll-mermaid to conditionally render Mermaid graphs](https://github.com/precice/precice.github.io/pull/726) |
 
-### [CircuitVerse/CircuitVerse](https://github.com/CircuitVerse/CircuitVerse) · 1307 stars
+### [CircuitVerse/CircuitVerse](https://github.com/CircuitVerse/CircuitVerse) · 1308 stars
 
 1 merged · 0 open
 
@@ -115,4 +115,4 @@
 | 2026-04-06 | open | +4/-4 | [Updated Twitter logo and branding to X in footer](https://github.com/c2siorg/c2siorg.github.io/pull/22) |
 | 2026-02-24 | merged | +2/-1 | [Fix accordion icon state to match expanded/collapsed panels](https://github.com/c2siorg/c2siorg.github.io/pull/17) |
 
-<sub>last updated 2026-12-21</sub>
+<sub>last updated 2026-12-22</sub>
