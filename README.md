@@ -11,7 +11,7 @@
 | issues filed | 50 |
 | repositories touched | 6 |
 
-<sub>window: 2025-12-24 to 2026-12-24</sub>
+<sub>window: 2025-12-25 to 2026-12-25</sub>
 
 ## monthly activity
 
@@ -115,4 +115,4 @@
 | 2026-04-06 | open | +4/-4 | [Updated Twitter logo and branding to X in footer](https://github.com/c2siorg/c2siorg.github.io/pull/22) |
 | 2026-02-24 | merged | +2/-1 | [Fix accordion icon state to match expanded/collapsed panels](https://github.com/c2siorg/c2siorg.github.io/pull/17) |
 
-<sub>last updated 2026-12-24</sub>
+<sub>last updated 2026-12-25</sub>
