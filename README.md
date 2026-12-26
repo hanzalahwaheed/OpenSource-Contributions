@@ -6,12 +6,12 @@
 
 | metric | count |
 | --- | ---: |
-| merged pull requests | 43 |
-| pull requests included | 44 |
+| merged pull requests | 44 |
+| pull requests included | 45 |
 | issues filed | 50 |
-| repositories touched | 6 |
+| repositories touched | 7 |
 
-<sub>window: 2025-12-25 to 2026-12-25</sub>
+<sub>window: 2025-12-26 to 2026-12-26</sub>
 
 ## monthly activity
 
@@ -25,6 +25,7 @@
 2026-08   10  ███████████
 2026-09    4  █████
 2026-10    1  ██
+2026-12    1  ██
 ```
 
 ## repositories
@@ -115,4 +116,12 @@
 | 2026-04-06 | open | +4/-4 | [Updated Twitter logo and branding to X in footer](https://github.com/c2siorg/c2siorg.github.io/pull/22) |
 | 2026-02-24 | merged | +2/-1 | [Fix accordion icon state to match expanded/collapsed panels](https://github.com/c2siorg/c2siorg.github.io/pull/17) |
 
-<sub>last updated 2026-12-25</sub>
+### [vtbossss/blurt](https://github.com/vtbossss/blurt) · 0 stars
+
+1 merged · 0 open
+
+| date | state | diff | title |
+| --- | --- | ---: | --- |
+| 2026-12-26 | merged | +0/-2 | [Update README to remove working name section](https://github.com/vtbossss/blurt/pull/3) |
+
+<sub>last updated 2026-12-26</sub>
