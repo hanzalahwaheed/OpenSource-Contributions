@@ -7,11 +7,11 @@
 | metric | count |
 | --- | ---: |
 | merged pull requests | 44 |
-| pull requests included | 45 |
+| pull requests included | 54 |
 | issues filed | 50 |
 | repositories touched | 7 |
 
-<sub>window: 2025-12-26 to 2026-12-26</sub>
+<sub>window: 2025-12-27 to 2026-12-27</sub>
 
 ## monthly activity
 
@@ -25,7 +25,7 @@
 2026-08   10  ███████████
 2026-09    4  █████
 2026-10    1  ██
-2026-12    1  ██
+2026-12   10  ███████████
 ```
 
 ## repositories
@@ -118,10 +118,19 @@
 
 ### [vtbossss/blurt](https://github.com/vtbossss/blurt) · 0 stars
 
-1 merged · 0 open
+1 merged · 9 open
 
 | date | state | diff | title |
 | --- | --- | ---: | --- |
+| 2026-12-27 | open | +31024/-117 | [Staging: the whole app on the real backend](https://github.com/vtbossss/blurt/pull/48) |
+| 2026-12-26 | open | +3125/-300 | [app: Blurt in 10 Indian languages and English](https://github.com/vtbossss/blurt/pull/37) |
+| 2026-12-26 | open | +274/-39 | [app: every loading, empty, error and offline state](https://github.com/vtbossss/blurt/pull/34) |
+| 2026-12-26 | open | +479/-11 | [app: share a line as a picture](https://github.com/vtbossss/blurt/pull/33) |
+| 2026-12-26 | open | +135/-9 | [app: try Blurt with a short story first](https://github.com/vtbossss/blurt/pull/32) |
+| 2026-12-26 | open | +460/-79 | [app: settings, and delete my data](https://github.com/vtbossss/blurt/pull/31) |
+| 2026-12-26 | open | +173/-10 | [app: Android app file, icon, splash screen and link preview](https://github.com/vtbossss/blurt/pull/30) |
+| 2026-12-26 | open | +741/-167 | [app: check recording and sending in every possible order](https://github.com/vtbossss/blurt/pull/29) |
+| 2026-12-26 | open | +25612/-93 | [client: the app, with talk, books, journal and recap (phases 0 to 3)](https://github.com/vtbossss/blurt/pull/13) |
 | 2026-12-26 | merged | +0/-2 | [Update README to remove working name section](https://github.com/vtbossss/blurt/pull/3) |
 
-<sub>last updated 2026-12-26</sub>
+<sub>last updated 2026-12-27</sub>
