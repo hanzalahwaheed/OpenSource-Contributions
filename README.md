@@ -6,26 +6,26 @@
 
 | metric | count |
 | --- | ---: |
-| merged pull requests | 44 |
-| pull requests included | 54 |
-| issues filed | 50 |
+| merged pull requests | 53 |
+| pull requests included | 57 |
+| issues filed | 65 |
 | repositories touched | 7 |
 
-<sub>window: 2025-12-27 to 2026-12-27</sub>
+<sub>window: 2025-12-28 to 2026-12-28</sub>
 
 ## monthly activity
 
 ```
-2026-02   26  ████████████████████████████
-2026-03    2  ███
-2026-04    2  ███
-2026-05   12  █████████████
-2026-06   23  █████████████████████████
-2026-07   14  ████████████████
-2026-08   10  ███████████
-2026-09    4  █████
-2026-10    1  ██
-2026-12   10  ███████████
+2026-02   26  ██████████████████████████
+2026-03    2  ██
+2026-04    2  ██
+2026-05   12  ████████████
+2026-06   23  ███████████████████████
+2026-07   14  ██████████████
+2026-08   10  ██████████
+2026-09    4  ████
+2026-10    1  █
+2026-12   28  ████████████████████████████
 ```
 
 ## repositories
@@ -74,6 +74,26 @@
 | 2026-02-26 | merged | +83/-17 | [feat: add form-error-alert component and use-error hook implementations](https://github.com/c2siorg/dataloom/pull/111) |
 | 2026-02-26 | merged | +24/-55 | [Feat/transform endpoint](https://github.com/c2siorg/dataloom/pull/108) |
 
+### [vtbossss/blurt](https://github.com/vtbossss/blurt) · 0 stars
+
+10 merged · 3 open
+
+| date | state | diff | title |
+| --- | --- | ---: | --- |
+| 2026-12-28 | merged | +906/-608 | [Show a new person four steps before Home](https://github.com/vtbossss/blurt/pull/103) |
+| 2026-12-28 | merged | +29/-18 | [Show takeaways in full on Android, and record for up to 3 minutes](https://github.com/vtbossss/blurt/pull/97) |
+| 2026-12-28 | open | +69/-1 | [app: say that people can speak in any of 11 languages](https://github.com/vtbossss/blurt/pull/81) |
+| 2026-12-28 | open | +2987/-82 | [app: build Circle, with sharing from the journal and back](https://github.com/vtbossss/blurt/pull/79) |
+| 2026-12-27 | merged | +69/-24 | [app: the Talk button says Blurt, and the logo is beside the name](https://github.com/vtbossss/blurt/pull/74) |
+| 2026-12-27 | merged | +77/-7 | [app: the sample button starts the tour, not the recap](https://github.com/vtbossss/blurt/pull/73) |
+| 2026-12-27 | open | +1633/-65 | [app: make You about the reader, and give Settings its own page](https://github.com/vtbossss/blurt/pull/71) |
+| 2026-12-27 | merged | +55/-585 | [app: stop asking for the chapter](https://github.com/vtbossss/blurt/pull/70) |
+| 2026-12-27 | merged | +646/-73 | [app: a tour of the main buttons, and a way on when something fails](https://github.com/vtbossss/blurt/pull/69) |
+| 2026-12-27 | merged | +1725/-292 | [app: find and add the first book on one page](https://github.com/vtbossss/blurt/pull/67) |
+| 2026-12-27 | merged | +7238/-901 | [app: play real recaps with sound](https://github.com/vtbossss/blurt/pull/64) |
+| 2026-12-27 | merged | +32290/-120 | [Staging: the whole app on the real backend](https://github.com/vtbossss/blurt/pull/48) |
+| 2026-12-26 | merged | +0/-2 | [Update README to remove working name section](https://github.com/vtbossss/blurt/pull/3) |
+
 ### [precice/precice.github.io](https://github.com/precice/precice.github.io) · 32 stars
 
 2 merged · 0 open
@@ -116,21 +136,4 @@
 | 2026-04-06 | open | +4/-4 | [Updated Twitter logo and branding to X in footer](https://github.com/c2siorg/c2siorg.github.io/pull/22) |
 | 2026-02-24 | merged | +2/-1 | [Fix accordion icon state to match expanded/collapsed panels](https://github.com/c2siorg/c2siorg.github.io/pull/17) |
 
-### [vtbossss/blurt](https://github.com/vtbossss/blurt) · 0 stars
-
-1 merged · 9 open
-
-| date | state | diff | title |
-| --- | --- | ---: | --- |
-| 2026-12-27 | open | +31024/-117 | [Staging: the whole app on the real backend](https://github.com/vtbossss/blurt/pull/48) |
-| 2026-12-26 | open | +3125/-300 | [app: Blurt in 10 Indian languages and English](https://github.com/vtbossss/blurt/pull/37) |
-| 2026-12-26 | open | +274/-39 | [app: every loading, empty, error and offline state](https://github.com/vtbossss/blurt/pull/34) |
-| 2026-12-26 | open | +479/-11 | [app: share a line as a picture](https://github.com/vtbossss/blurt/pull/33) |
-| 2026-12-26 | open | +135/-9 | [app: try Blurt with a short story first](https://github.com/vtbossss/blurt/pull/32) |
-| 2026-12-26 | open | +460/-79 | [app: settings, and delete my data](https://github.com/vtbossss/blurt/pull/31) |
-| 2026-12-26 | open | +173/-10 | [app: Android app file, icon, splash screen and link preview](https://github.com/vtbossss/blurt/pull/30) |
-| 2026-12-26 | open | +741/-167 | [app: check recording and sending in every possible order](https://github.com/vtbossss/blurt/pull/29) |
-| 2026-12-26 | open | +25612/-93 | [client: the app, with talk, books, journal and recap (phases 0 to 3)](https://github.com/vtbossss/blurt/pull/13) |
-| 2026-12-26 | merged | +0/-2 | [Update README to remove working name section](https://github.com/vtbossss/blurt/pull/3) |
-
-<sub>last updated 2026-12-27</sub>
+<sub>last updated 2026-12-28</sub>
