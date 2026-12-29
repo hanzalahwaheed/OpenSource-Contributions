@@ -6,26 +6,26 @@
 
 | metric | count |
 | --- | ---: |
-| merged pull requests | 53 |
-| pull requests included | 57 |
-| issues filed | 65 |
+| merged pull requests | 78 |
+| pull requests included | 81 |
+| issues filed | 75 |
 | repositories touched | 7 |
 
-<sub>window: 2025-12-28 to 2026-12-28</sub>
+<sub>window: 2025-12-29 to 2026-12-29</sub>
 
 ## monthly activity
 
 ```
-2026-02   26  ██████████████████████████
-2026-03    2  ██
-2026-04    2  ██
-2026-05   12  ████████████
-2026-06   23  ███████████████████████
-2026-07   14  ██████████████
-2026-08   10  ██████████
-2026-09    4  ████
+2026-02   26  ████████████
+2026-03    2  █
+2026-04    2  █
+2026-05   12  ██████
+2026-06   23  ███████████
+2026-07   14  ███████
+2026-08   10  █████
+2026-09    4  ██
 2026-10    1  █
-2026-12   28  ████████████████████████████
+2026-12   62  ████████████████████████████
 ```
 
 ## repositories
@@ -76,17 +76,41 @@
 
 ### [vtbossss/blurt](https://github.com/vtbossss/blurt) · 0 stars
 
-10 merged · 3 open
+35 merged · 2 open
 
 | date | state | diff | title |
 | --- | --- | ---: | --- |
+| 2026-12-29 | merged | +701/-321 | [client: Settings is a list of parts, with one part open at a time](https://github.com/vtbossss/blurt/pull/178) |
+| 2026-12-29 | open | +279/-41 | [client: the tour on the web slides from stop to stop, with driver.js](https://github.com/vtbossss/blurt/pull/177) |
+| 2026-12-29 | merged | +27/-24 | [client: say on step 4 that Blurt gives a recap](https://github.com/vtbossss/blurt/pull/175) |
+| 2026-12-29 | merged | +182/-77 | [client: typing on the web unfolds downwards, and a moving shape in the phone menu](https://github.com/vtbossss/blurt/pull/171) |
+| 2026-12-29 | merged | +12/-12 | [client: a new example line on Home](https://github.com/vtbossss/blurt/pull/170) |
+| 2026-12-29 | merged | +527/-186 | [client: a large mic on Home, Home in the middle of the menu, and Community](https://github.com/vtbossss/blurt/pull/169) |
+| 2026-12-29 | merged | +593/-86 | [client: type an entry instead of speaking](https://github.com/vtbossss/blurt/pull/167) |
+| 2026-12-29 | merged | +111/-7 | [client: choose a woman's or a man's voice for the recap](https://github.com/vtbossss/blurt/pull/165) |
+| 2026-12-29 | merged | +85/-43 | [client: delete everything on the backend with Delete my data](https://github.com/vtbossss/blurt/pull/164) |
+| 2026-12-29 | merged | +10/-1 | [client: keep text fields above the keyboard of an iPhone](https://github.com/vtbossss/blurt/pull/163) |
+| 2026-12-29 | merged | +75/-26 | [client: search for books from the third letter, with a limit while typing](https://github.com/vtbossss/blurt/pull/162) |
+| 2026-12-29 | merged | +72/-6 | [client: stop at Circle in the tour](https://github.com/vtbossss/blurt/pull/161) |
+| 2026-12-29 | merged | +59/-33 | [client: say that the recap comes from their own words](https://github.com/vtbossss/blurt/pull/160) |
+| 2026-12-29 | merged | +107/-25 | [client: show the drawn cover until the real one is there](https://github.com/vtbossss/blurt/pull/159) |
+| 2026-12-29 | merged | +34/-28 | [client: say the true reason for a daily limit, and let people try again](https://github.com/vtbossss/blurt/pull/158) |
+| 2026-12-29 | merged | +29/-4 | [client: rename week.ts, so that Circle works on a Mac](https://github.com/vtbossss/blurt/pull/157) |
+| 2026-12-28 | merged | +574/-44 | [client: ask once what people think of Blurt](https://github.com/vtbossss/blurt/pull/143) |
+| 2026-12-28 | merged | +3/-3 | [docs: put the new logo in the README banner](https://github.com/vtbossss/blurt/pull/139) |
+| 2026-12-28 | merged | +10/-2 | [client: a sharp browser tab icon, and an iPhone home screen icon](https://github.com/vtbossss/blurt/pull/133) |
+| 2026-12-28 | merged | +57/-33 | [client: put the final logo in the app](https://github.com/vtbossss/blurt/pull/132) |
+| 2026-12-28 | merged | +135/-61 | [Play what Blurt kept, and pin or share only their own words](https://github.com/vtbossss/blurt/pull/127) |
+| 2026-12-28 | merged | +47/-45 | [Say that the recap is a summary, not their recording](https://github.com/vtbossss/blurt/pull/124) |
+| 2026-12-28 | merged | +471/-54 | [Start a tour of the real Home after the first steps](https://github.com/vtbossss/blurt/pull/122) |
+| 2026-12-28 | merged | +490/-183 | [Play their own recap in the first steps, and simplify Home](https://github.com/vtbossss/blurt/pull/112) |
 | 2026-12-28 | merged | +906/-608 | [Show a new person four steps before Home](https://github.com/vtbossss/blurt/pull/103) |
 | 2026-12-28 | merged | +29/-18 | [Show takeaways in full on Android, and record for up to 3 minutes](https://github.com/vtbossss/blurt/pull/97) |
 | 2026-12-28 | open | +69/-1 | [app: say that people can speak in any of 11 languages](https://github.com/vtbossss/blurt/pull/81) |
-| 2026-12-28 | open | +2987/-82 | [app: build Circle, with sharing from the journal and back](https://github.com/vtbossss/blurt/pull/79) |
+| 2026-12-28 | merged | +2987/-82 | [app: build Circle, with sharing from the journal and back](https://github.com/vtbossss/blurt/pull/79) |
 | 2026-12-27 | merged | +69/-24 | [app: the Talk button says Blurt, and the logo is beside the name](https://github.com/vtbossss/blurt/pull/74) |
 | 2026-12-27 | merged | +77/-7 | [app: the sample button starts the tour, not the recap](https://github.com/vtbossss/blurt/pull/73) |
-| 2026-12-27 | open | +1633/-65 | [app: make You about the reader, and give Settings its own page](https://github.com/vtbossss/blurt/pull/71) |
+| 2026-12-27 | merged | +1779/-211 | [app: make You about the reader, and give Settings its own page](https://github.com/vtbossss/blurt/pull/71) |
 | 2026-12-27 | merged | +55/-585 | [app: stop asking for the chapter](https://github.com/vtbossss/blurt/pull/70) |
 | 2026-12-27 | merged | +646/-73 | [app: a tour of the main buttons, and a way on when something fails](https://github.com/vtbossss/blurt/pull/69) |
 | 2026-12-27 | merged | +1725/-292 | [app: find and add the first book on one page](https://github.com/vtbossss/blurt/pull/67) |
@@ -103,7 +127,7 @@
 | 2026-02-23 | merged | +12/-4 | [Add keyboard shortcut to focus algolia search input box.](https://github.com/precice/precice.github.io/pull/790) |
 | 2026-02-22 | merged | +10/-5 | [Add jekyll-mermaid to conditionally render Mermaid graphs](https://github.com/precice/precice.github.io/pull/726) |
 
-### [CircuitVerse/CircuitVerse](https://github.com/CircuitVerse/CircuitVerse) · 1312 stars
+### [CircuitVerse/CircuitVerse](https://github.com/CircuitVerse/CircuitVerse) · 1313 stars
 
 1 merged · 0 open
 
@@ -119,7 +143,7 @@
 | --- | --- | ---: | --- |
 | 2026-02-19 | merged | +3/-3 | [Update CircuitVerse YouTube Channel link](https://github.com/CircuitVerse/CircuitVerseDocs/pull/527) |
 
-### [c2siorg/GSoC](https://github.com/c2siorg/GSoC) · 16 stars
+### [c2siorg/GSoC](https://github.com/c2siorg/GSoC) · 17 stars
 
 1 merged · 0 open
 
@@ -136,4 +160,4 @@
 | 2026-04-06 | open | +4/-4 | [Updated Twitter logo and branding to X in footer](https://github.com/c2siorg/c2siorg.github.io/pull/22) |
 | 2026-02-24 | merged | +2/-1 | [Fix accordion icon state to match expanded/collapsed panels](https://github.com/c2siorg/c2siorg.github.io/pull/17) |
 
-<sub>last updated 2026-12-28</sub>
+<sub>last updated 2026-12-29</sub>
