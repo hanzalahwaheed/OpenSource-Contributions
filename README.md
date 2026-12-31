@@ -7,11 +7,11 @@
 | metric | count |
 | --- | ---: |
 | merged pull requests | 86 |
-| pull requests included | 88 |
+| pull requests included | 89 |
 | issues filed | 75 |
 | repositories touched | 7 |
 
-<sub>window: 2025-12-30 to 2026-12-30</sub>
+<sub>window: 2025-12-31 to 2026-12-31</sub>
 
 ## monthly activity
 
@@ -22,20 +22,21 @@
 2026-05   12  █████
 2026-06   23  ██████████
 2026-07   14  ██████
-2026-08   10  █████
+2026-08   10  ████
 2026-09    4  ██
 2026-10    1  █
-2026-12   69  ████████████████████████████
+2026-12   70  ████████████████████████████
 ```
 
 ## repositories
 
 ### [vtbossss/blurt](https://github.com/vtbossss/blurt) · 0 stars
 
-43 merged · 1 open
+43 merged · 2 open
 
 | date | state | diff | title |
 | --- | --- | ---: | --- |
+| 2026-12-30 | open | +3169/-565 | [client: real circles, and the next open issues](https://github.com/vtbossss/blurt/pull/198) |
 | 2026-12-29 | merged | +313/-168 | [client: Globe and Circle fill large screens](https://github.com/vtbossss/blurt/pull/194) |
 | 2026-12-29 | merged | +116/-72 | [client: Next on "What are you reading?", and a clear post box in Globe](https://github.com/vtbossss/blurt/pull/193) |
 | 2026-12-29 | merged | +905/-77 | [client: real friends, with an invite link](https://github.com/vtbossss/blurt/pull/189) |
@@ -134,7 +135,7 @@
 | 2026-02-23 | merged | +12/-4 | [Add keyboard shortcut to focus algolia search input box.](https://github.com/precice/precice.github.io/pull/790) |
 | 2026-02-22 | merged | +10/-5 | [Add jekyll-mermaid to conditionally render Mermaid graphs](https://github.com/precice/precice.github.io/pull/726) |
 
-### [CircuitVerse/CircuitVerse](https://github.com/CircuitVerse/CircuitVerse) · 1318 stars
+### [CircuitVerse/CircuitVerse](https://github.com/CircuitVerse/CircuitVerse) · 1319 stars
 
 1 merged · 0 open
 
@@ -167,4 +168,4 @@
 | 2026-04-06 | open | +4/-4 | [Updated Twitter logo and branding to X in footer](https://github.com/c2siorg/c2siorg.github.io/pull/22) |
 | 2026-02-24 | merged | +2/-1 | [Fix accordion icon state to match expanded/collapsed panels](https://github.com/c2siorg/c2siorg.github.io/pull/17) |
 
-<sub>last updated 2026-12-30</sub>
+<sub>last updated 2026-12-31</sub>
