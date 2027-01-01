@@ -7,11 +7,11 @@
 | metric | count |
 | --- | ---: |
 | merged pull requests | 86 |
-| pull requests included | 89 |
+| pull requests included | 90 |
 | issues filed | 75 |
 | repositories touched | 7 |
 
-<sub>window: 2025-12-31 to 2026-12-31</sub>
+<sub>window: 2026-01-01 to 2027-01-01</sub>
 
 ## monthly activity
 
@@ -26,16 +26,18 @@
 2026-09    4  ██
 2026-10    1  █
 2026-12   70  ████████████████████████████
+2027-01    1  █
 ```
 
 ## repositories
 
 ### [vtbossss/blurt](https://github.com/vtbossss/blurt) · 0 stars
 
-43 merged · 2 open
+43 merged · 3 open
 
 | date | state | diff | title |
 | --- | --- | ---: | --- |
+| 2027-01-01 | open | +103/-36 | [client: "Add a book" in words on Home, and the tour light in the right place on Android](https://github.com/vtbossss/blurt/pull/211) |
 | 2026-12-30 | open | +3169/-565 | [client: real circles, and the next open issues](https://github.com/vtbossss/blurt/pull/198) |
 | 2026-12-29 | merged | +313/-168 | [client: Globe and Circle fill large screens](https://github.com/vtbossss/blurt/pull/194) |
 | 2026-12-29 | merged | +116/-72 | [client: Next on "What are you reading?", and a clear post box in Globe](https://github.com/vtbossss/blurt/pull/193) |
@@ -168,4 +170,4 @@
 | 2026-04-06 | open | +4/-4 | [Updated Twitter logo and branding to X in footer](https://github.com/c2siorg/c2siorg.github.io/pull/22) |
 | 2026-02-24 | merged | +2/-1 | [Fix accordion icon state to match expanded/collapsed panels](https://github.com/c2siorg/c2siorg.github.io/pull/17) |
 
-<sub>last updated 2026-12-31</sub>
+<sub>last updated 2027-01-01</sub>
