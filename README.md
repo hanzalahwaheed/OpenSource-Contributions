@@ -6,12 +6,12 @@
 
 | metric | count |
 | --- | ---: |
-| merged pull requests | 86 |
-| pull requests included | 90 |
-| issues filed | 75 |
+| merged pull requests | 90 |
+| pull requests included | 96 |
+| issues filed | 76 |
 | repositories touched | 7 |
 
-<sub>window: 2026-01-01 to 2027-01-01</sub>
+<sub>window: 2026-01-02 to 2027-01-02</sub>
 
 ## monthly activity
 
@@ -26,19 +26,25 @@
 2026-09    4  ██
 2026-10    1  █
 2026-12   70  ████████████████████████████
-2027-01    1  █
+2027-01    8  ████
 ```
 
 ## repositories
 
 ### [vtbossss/blurt](https://github.com/vtbossss/blurt) · 0 stars
 
-43 merged · 3 open
+47 merged · 5 open
 
 | date | state | diff | title |
 | --- | --- | ---: | --- |
-| 2027-01-01 | open | +103/-36 | [client: "Add a book" in words on Home, and the tour light in the right place on Android](https://github.com/vtbossss/blurt/pull/211) |
-| 2026-12-30 | open | +3169/-565 | [client: real circles, and the next open issues](https://github.com/vtbossss/blurt/pull/198) |
+| 2027-01-02 | open | +480/-44 | [api: a recap of one session, for "Play this session" in the journal](https://github.com/vtbossss/blurt/pull/227) |
+| 2027-01-02 | merged | +178/-103 | [client: say what each recap is about, and play the whole book from Journal](https://github.com/vtbossss/blurt/pull/226) |
+| 2027-01-01 | merged | +861/-175 | [client: talk and hear the recap right in Journal on a laptop](https://github.com/vtbossss/blurt/pull/221) |
+| 2027-01-01 | open | +2231/-92 | [client: log in with an email, and the same You page on every device](https://github.com/vtbossss/blurt/pull/214) |
+| 2027-01-01 | merged | +185/-68 | [client: a clear way to add a book on Home](https://github.com/vtbossss/blurt/pull/213) |
+| 2027-01-01 | merged | +121/-6 | [client: add the black and white theme](https://github.com/vtbossss/blurt/pull/212) |
+| 2027-01-01 | open | +33/-5 | [client: the tour's light in the right place on Android](https://github.com/vtbossss/blurt/pull/211) |
+| 2026-12-30 | open | +3150/-560 | [client: real circles, and the next open issues](https://github.com/vtbossss/blurt/pull/198) |
 | 2026-12-29 | merged | +313/-168 | [client: Globe and Circle fill large screens](https://github.com/vtbossss/blurt/pull/194) |
 | 2026-12-29 | merged | +116/-72 | [client: Next on "What are you reading?", and a clear post box in Globe](https://github.com/vtbossss/blurt/pull/193) |
 | 2026-12-29 | merged | +905/-77 | [client: real friends, with an invite link](https://github.com/vtbossss/blurt/pull/189) |
@@ -170,4 +176,4 @@
 | 2026-04-06 | open | +4/-4 | [Updated Twitter logo and branding to X in footer](https://github.com/c2siorg/c2siorg.github.io/pull/22) |
 | 2026-02-24 | merged | +2/-1 | [Fix accordion icon state to match expanded/collapsed panels](https://github.com/c2siorg/c2siorg.github.io/pull/17) |
 
-<sub>last updated 2027-01-01</sub>
+<sub>last updated 2027-01-02</sub>
